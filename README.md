@@ -13,7 +13,7 @@ The repo includes a small sample, `data/penguins_sample.csv`, with 19 rows. One 
 
 ## Diagram
 
-![Architecture diagram](assets/ETL_Architecture.jpg)
+![Architecture diagram](assets/ETL_Architecture.png)
 
 ## How it works
 
